@@ -1,8 +1,16 @@
 @import '_style/_default/global-settings'
 
+$dark-background-image = hexo-config('background.dark_image_url')
+
 body.dm-dark
-  background: black
-  background-image: none
+  if $dark-background-image
+    background: linear-gradient(rgba(15, 15, 20, 0.55), rgba(15, 15, 20, 0.55)), url($root-path + $dark-background-image)
+    background-position: center
+    background-size: cover
+    background-attachment: unquote(hexo-config('background.attachment'))
+  else
+    background: black
+    background-image: none
   color: darkmode-text
   transition: background 0.5s ease-out
   -moz-transition: background 0.5s ease-out
