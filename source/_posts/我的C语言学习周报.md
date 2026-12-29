@@ -1,4 +1,5 @@
 ---
+comments: true
 title: 我的C语言学习周报
 date: 2026-09-25 15:18:05
 tags:
