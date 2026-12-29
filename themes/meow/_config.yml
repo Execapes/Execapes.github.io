@@ -136,19 +136,19 @@ root: /
 comment:
   post_enable: true # add comment module at posts 在文章页面增加评论模块
   about_enable: true # add comment module at about page 在关于页增加评论模块
-  data_repo:
-  data_repo_id:
-  data_category:
-  data_category_id:
-  data_mapping:
-  data_strict:
-  data_reactions_enabled:
-  data_emit_metadata:
-  data_input_position:
-  data_theme:
-  data_lang:
-  data_loading: # stay blank if you don't want to load comments lazily 如不启用懒加载则置空此项
-  crossorigin:
+  data_repo: "Execapes/blog-comments"
+  data_repo_id: "R_kgDOWmKAVg"
+  data_category: "Announcements"
+  data_category_id: "DIC_kwDOWmKAVs4DOqFj"
+  data_mapping: "pathname"
+  data_strict: "0"
+  data_reactions_enabled: "1"
+  data_emit_metadata: "0"
+  data_input_position: "bottom"
+  data_theme: "noborder_light"
+  data_lang: "zh-CN"
+  data_loading: "lazy" # stay blank if you don't want to load comments lazily 如不启用懒加载则置空此项
+  crossorigin: "anonymous"
 
 # credits module 致谢栏目
 credits:
